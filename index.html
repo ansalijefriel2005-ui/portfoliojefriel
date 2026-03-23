@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jefriel Ansali | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: radial-gradient(circle at top, #111, #000);
+    color: white;
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+}
+
+/* PROFILE */
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    animation: fadeUp 1.2s ease;
+}
+
+.profile img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #00e5ff;
+    box-shadow: 0 0 20px #00e5ff;
+    animation: float 3s ease-in-out infinite;
+}
+
+.profile h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.profile p {
+    color: #aaa;
+}
+
+/* GLASS CARD */
+.card {
+    margin-top: 30px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.4s;
+    animation: fadeUp 1s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 0 20px rgba(0,229,255,0.3);
+}
+
+/* PROJECT GRID */
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+/* PROJECT CARD */
+.project {
+    padding: 20px;
+    border-radius: 12px;
+    background: #111;
+    transition: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.project:hover {
+    transform: scale(1.05);
+}
+
+/* glowing border */
+.project::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #00e5ff, transparent);
+    top: 0;
+    left: -100%;
+    transition: 0.5s;
+}
+
+.project:hover::before {
+    left: 100%;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: linear-gradient(45deg, #00e5ff, #00bcd4);
+    border-radius: 6px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+}
+
+/* GALLERY */
+.gallery {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+}
+
+.gallery img {
+    width: 220px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+/* ANIMATIONS */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* FOOTER */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #777;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <div class="profile">
+        <img src="https://scontent.fdvo1-1.fna.fbcdn.net/v/t39.30808-1/586344567_1340464287772946_4762892728438633904_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=111&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeHdTW541al44p4fg2cDhwqnQRfS2aaJKCJBF9LZpokoIoFNnpmUV_0asOv6Hh7Gxqtjsym1G1oW-MFgyVO0e84h&_nc_ohc=2XQe5ImunIQQ7kNvwH-Z45r&_nc_oc=AdpGQ1va3uGMXvD3Lkvn-laK214VvXchTtJ1iJ2mbKWfTNSfC3I9Pu36FlOxB_tf26Y&_nc_zt=24&_nc_ht=scontent.fdvo1-1.fna&_nc_gid=Mc3UUU6JyDIg_-qq5NS_xg&_nc_ss=7a32e&oh=00_AfwyHqedgcGfkhtUuAQPkwd91lPlG_bGLucEjeZ9Yz7-Ww&oe=69C6ED0E" alt="profile">
+        <div>
+            <h1>Jefriel Ansali</h1>
+            <p>AI Developer • Full Stack Engineer • Creative Builder</p>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I create modern web applications, AI tools, and interactive digital experiences.
+            Passionate about clean design and powerful functionality.
+        </p>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="card">
+        <h2>Projects</h2>
+        <div class="projects">
+
+            <div class="project">
+                <h3>AI Chatbot</h3>
+                <p>Conversational AI system.</p>
+            </div>
+
+            <div class="project">
+                <h3>Portfolio Website</h3>
+                <p>Modern personal branding site.</p>
+            </div>
+
+            <div class="project">
+                <h3>Automation Tool</h3>
+                <p>Automates workflows efficiently.</p>
+            </div>
+
+            <div class="project">
+                <h3>Dashboard UI</h3>
+                <p>Real-time analytics system.</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div class="card">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://picsum.photos/300/200?1">
+            <img src="https://picsum.photos/300/200?2">
+            <img src="https://picsum.photos/300/200?3">
+            <img src="https://picsum.photos/300/200?4">
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: ansalijefriel@gmail.com</p>
+        <a href="#" class="btn">Let's Work</a>
+    </div>
+
+    <div class="footer">
+        © 2026 Jefriel Ansali
+    </div>
+
+</div>
+
+</body>
+</html>
